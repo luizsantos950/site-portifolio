@@ -1,2 +1,13 @@
-# site-portifolio
-Página web simples desenvolvida com HTML, CSS e JavaScript para prática de front-end.
+# Site Portfólio
+
+Projeto simples de página web.
+
+## Tecnologias:
+- HTML
+- CSS
+- JavaScript
+
+## Funcionalidades:
+- Estrutura de página
+- Estilização
+- Interação com botão
